@@ -3,4 +3,4 @@ W/L/BE 15/20/9   avg/trade +0.617%   net on $582 notional +157.97 USD (after 0.1
 after estimated funding (44 trades): avg +0.630%   net +161.25 USD
   LONG: 1 trades, net -39.17 USD
   SHORT: 43 trades, net +197.14 USD
-open now: BTC_USDT SHORT @ 45474.8
+open now: BTC_USDT SHORT @ 45474.8, SOL_USDT SHORT @ 56.64
