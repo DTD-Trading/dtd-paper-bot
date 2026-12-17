@@ -1,6 +1,6 @@
-closed trades: 44
-W/L/BE 15/20/9   avg/trade +0.617%   net on $582 notional +157.97 USD (after 0.16% fee)
-after estimated funding (44 trades): avg +0.630%   net +161.25 USD
+closed trades: 45
+W/L/BE 15/21/9   avg/trade +0.463%   net on $582 notional +121.27 USD (after 0.16% fee)
+after estimated funding (45 trades): avg +0.477%   net +124.81 USD
   LONG: 1 trades, net -39.17 USD
-  SHORT: 43 trades, net +197.14 USD
-open now: BTC_USDT SHORT @ 45474.8, SOL_USDT SHORT @ 56.64, XRP_USDT SHORT @ 0.7453, LINK_USDT SHORT @ 6.886, ETH_USDT SHORT @ 1364.46
+  SHORT: 44 trades, net +160.44 USD
+open now: BTC_USDT SHORT @ 45474.8, SOL_USDT SHORT @ 56.64, XRP_USDT SHORT @ 0.7453, ETH_USDT SHORT @ 1364.46
